@@ -2,8 +2,6 @@
 
 Can you trust a result once it's tested fairly? Most of these projects put that question to trading strategies, risk models and forecasts.
 
-I'm looking for a Summer 2027 internship in quantitative finance, risk, data science or software.
-
 [LinkedIn](https://www.linkedin.com/in/haykal-rubiarto-106234358/) · [haykal.rubiarto@gmail.com](mailto:haykal.rubiarto@gmail.com)
 
 ## Projects
